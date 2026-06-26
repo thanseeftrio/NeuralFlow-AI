@@ -1,0 +1,1294 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NeuralFlow AI | Automate Every Data Decision with AI</title>
+<meta content="NeuralFlow AI provides high-performance enterprise data automation. Experience a dark, immersive command center for technical decision-makers." name="description"/>
+<!-- Open Graph / Facebook -->
+<meta content="website" property="og:type"/>
+<meta content="https://neuralflow.ai/" property="og:url"/>
+<meta content="NeuralFlow AI | Automate Every Data Decision" property="og:title"/>
+<meta content="Next-generation AI engine for high-performance enterprise environments." property="og:description"/>
+<meta content="placeholder" property="og:image"/>
+<!-- Twitter -->
+<meta content="summary_large_image" property="twitter:card"/>
+<meta content="https://neuralflow.ai/" property="twitter:url"/>
+<meta content="NeuralFlow AI | Automate Every Data Decision" property="twitter:title"/>
+<meta content="Next-generation AI engine for high-performance enterprise environments." property="twitter:description"/>
+<meta content="placeholder" property="twitter:image"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed": "#191c20",
+                    "on-secondary-container": "#172b36",
+                    "on-primary-fixed": "#11141c",
+                    "tertiary-fixed-dim": "#c0c5d2",
+                    "outline": "#757885",
+                    "on-background": "#f1f6f4",
+                    "tertiary": "#d0d4e0",
+                    "surface": "#172b36",
+                    "primary-fixed-dim": "#ffc801",
+                    "surface-container-low": "#114c5a",
+                    "on-surface": "#f1f6f4",
+                    "on-secondary-fixed-variant": "#a2a8bc",
+                    "surface-container-high": "#114c5a",
+                    "background": "#172b36",
+                    "secondary-container": "#ff9932",
+                    "surface-variant": "#114c5a",
+                    "on-secondary-fixed": "#14161f",
+                    "error": "#ffb4ab",
+                    "inverse-surface": "#f1f6f4",
+                    "on-surface-variant": "#d9e8e2",
+                    "primary-fixed": "#f1f6f4",
+                    "on-tertiary-container": "#ffffff",
+                    "surface-container-lowest": "#172b36",
+                    "on-error": "#690005",
+                    "inverse-on-surface": "#114c5a",
+                    "on-primary-container": "#172b36",
+                    "outline-variant": "#434655",
+                    "on-tertiary": "#1a1d24",
+                    "primary": "#f1f6f4",
+                    "surface-dim": "#172b36",
+                    "error-container": "#93000a",
+                    "inverse-primary": "#484d5f",
+                    "surface-container": "#114c5a",
+                    "surface-tint": "#ffc801",
+                    "on-error-container": "#ffdad6",
+                    "secondary-fixed": "#ff9932",
+                    "primary-container": "#ffc801",
+                    "surface-container-highest": "#114c5a",
+                    "on-primary-fixed-variant": "#4a4f63",
+                    "on-secondary": "#1d202b",
+                    "tertiary-container": "#424657",
+                    "tertiary-fixed": "#e2e6f4",
+                    "on-tertiary-fixed-variant": "#424657",
+                    "secondary": "#ff9932",
+                    "secondary-fixed-dim": "#ffc801",
+                    "on-primary": "#172b36",
+                    "surface-bright": "#114c5a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "lg": "1.5rem",
+                    "md": "1rem",
+                    "xs": "0.25rem",
+                    "margin": "32px",
+                    "xl": "2rem",
+                    "sm": "0.5rem",
+                    "unit": "4px",
+                    "2xl": "3rem"
+            },
+            "fontFamily": {
+                    "display-lg-mobile": ["Inter"],
+                    "code-sm": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "display-lg-mobile": ["32px", {"lineHeight": "1.2", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                    "code-sm": ["13px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        :root {
+            --bg-base: #172b36;
+            --surface-1: #114c5a;
+            --glass-bg: rgba(17, 76, 90, 0.8);
+            --border-subtle: rgba(241, 246, 244, 0.08);
+            --primary-glow: 0 0 15px rgba(255, 200, 1, 0.3);
+            --purple-glow: 0 0 15px rgba(255, 153, 50, 0.3);
+        }
+
+        body {
+            background-color: var(--bg-base);
+            color: #f1f6f4;
+            scroll-behavior: smooth;
+        }
+
+        .glass-card {
+            background: var(--surface-1);
+            border: 1px solid var(--border-subtle);
+            backdrop-filter: blur(12px);
+            transition: transform 180ms ease-out, box-shadow 180ms ease-out;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-4px) scale(1.01);
+            box-shadow: var(--primary-glow);
+        }
+
+        .animate-stagger > * {
+            opacity: 0;
+            animation: fadeIn 0.5s ease-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .animate-stagger > *:nth-child(1) { animation-delay: 0.1s; }
+        .animate-stagger > *:nth-child(2) { animation-delay: 0.2s; }
+        .animate-stagger > *:nth-child(3) { animation-delay: 0.3s; }
+        .animate-stagger > *:nth-child(4) { animation-delay: 0.4s; }
+
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+
+        .accordion-item.active .accordion-content {
+            max-height: 500px;
+        }
+
+        .shimmer-border {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .shimmer-border::after {
+            content: '';
+            position: absolute;
+            top: -50%; left: -50%;
+            width: 200%; height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(224, 226, 235, 0.1), transparent);
+            animation: shimmer 4s infinite linear;
+        }
+
+        @keyframes shimmer {
+            0% { transform: translate(-30%, -30%); }
+            100% { transform: translate(30%, 30%); }
+        }
+
+        .toggle-checked:checked + .toggle-label {
+            background-color: #b3b8ca;
+        }
+
+        .toggle-checked:checked + .toggle-label div {
+            transform: translateX(100%);
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        /* ═══════════════════════════════════════════════════
+           SCROLL PROGRESS BAR
+        ═══════════════════════════════════════════════════ */
+        #scroll-progress {
+            position: fixed;
+            top: 0; left: 0;
+            width: 0%;
+            height: 3px;
+            z-index: 9999;
+            background: linear-gradient(90deg, #ffc801, #ff9932, #f1f6f4);
+            transition: width 0.05s linear;
+            box-shadow: 0 0 12px rgba(255,200,1,0.7);
+        }
+
+        /* ═══════════════════════════════════════════════════
+           REVEAL-ON-SCROLL BASE STATES
+        ═══════════════════════════════════════════════════ */
+        [data-reveal] {
+            opacity: 0;
+            transition: opacity 0.7s cubic-bezier(.22,1,.36,1),
+                        transform 0.7s cubic-bezier(.22,1,.36,1);
+            will-change: opacity, transform;
+        }
+        [data-reveal='up']      { transform: translateY(52px); }
+        [data-reveal='down']    { transform: translateY(-40px); }
+        [data-reveal='left']    { transform: translateX(-60px); }
+        [data-reveal='right']   { transform: translateX(60px); }
+        [data-reveal='scale']   { transform: scale(0.88); }
+        [data-reveal='flip']    { transform: perspective(600px) rotateX(18deg) translateY(40px); }
+        [data-reveal='zoom']    { transform: scale(0.75); filter: blur(6px); }
+
+        [data-reveal].is-visible {
+            opacity: 1;
+            transform: none;
+            filter: none;
+        }
+
+        /* Stagger delays for children */
+        [data-stagger] > * {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.6s cubic-bezier(.22,1,.36,1),
+                        transform 0.6s cubic-bezier(.22,1,.36,1);
+        }
+        [data-stagger].is-visible > *:nth-child(1)  { opacity:1; transform:none; transition-delay: 0.05s; }
+        [data-stagger].is-visible > *:nth-child(2)  { opacity:1; transform:none; transition-delay: 0.15s; }
+        [data-stagger].is-visible > *:nth-child(3)  { opacity:1; transform:none; transition-delay: 0.25s; }
+        [data-stagger].is-visible > *:nth-child(4)  { opacity:1; transform:none; transition-delay: 0.35s; }
+        [data-stagger].is-visible > *:nth-child(5)  { opacity:1; transform:none; transition-delay: 0.45s; }
+        [data-stagger].is-visible > *:nth-child(6)  { opacity:1; transform:none; transition-delay: 0.55s; }
+
+        /* Navbar shrink on scroll */
+        header.scrolled {
+            padding-top: 0.25rem;
+            padding-bottom: 0.25rem;
+            box-shadow: 0 4px 32px rgba(0,0,0,0.5);
+        }
+        header { transition: padding 0.3s ease, box-shadow 0.3s ease; }
+
+        /* Parallax section dividers */
+        .section-divider {
+            height: 120px;
+            overflow: hidden;
+            position: relative;
+        }
+        .section-divider svg {
+            position: absolute;
+            bottom: 0; left: 0;
+            width: 100%;
+        }
+
+        /* Glowing section headings when visible */
+        [data-reveal='up'].is-visible h2,
+        .reveal-heading.is-visible {
+            text-shadow: 0 0 40px rgba(255,200,1,0.18);
+        }
+
+        /* Animated underline on section titles */
+        .animated-underline {
+            position: relative;
+            display: inline-block;
+        }
+        .animated-underline::after {
+            content: '';
+            position: absolute;
+            bottom: -4px; left: 0;
+            width: 0; height: 2px;
+            background: linear-gradient(90deg,#ffc801,#ff9932);
+            transition: width 0.8s cubic-bezier(.22,1,.36,1) 0.3s;
+            border-radius: 2px;
+        }
+        [data-reveal].is-visible .animated-underline::after,
+        .animated-underline.is-visible::after {
+            width: 100%;
+        }
+
+        /* Floating badge pulse */
+        @keyframes badgePulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(255,200,1,0.35); }
+            50%       { box-shadow: 0 0 0 8px rgba(255,200,1,0); }
+        }
+        .badge-pulse { animation: badgePulse 2.5s ease-in-out infinite; }
+
+        /* Number counter roll */
+        .count-up { display: inline-block; }
+
+        /* CTA glow beam */
+        @keyframes beamRotate {
+            from { transform: rotate(0deg); }
+            to   { transform: rotate(360deg); }
+        }
+        .cta-beam {
+            position: absolute;
+            inset: -120px;
+            background: conic-gradient(from 0deg, transparent 70%, rgba(255,200,1,0.07) 80%, transparent 90%);
+            animation: beamRotate 8s linear infinite;
+            pointer-events: none;
+        }
+
+        /* Testimonial slide-in */
+        .testimonial-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .testimonial-card:hover {
+            transform: translateY(-6px) scale(1.01);
+            box-shadow: 0 0 40px rgba(255,153,50,0.18);
+        }
+
+        /* Pricing card hover glow tiers */
+        .price-glow-1:hover { box-shadow: 0 0 30px rgba(255,200,1,0.15); }
+        .price-glow-2:hover { box-shadow: 0 0 40px rgba(179,184,202,0.25); }
+        .price-glow-3:hover { box-shadow: 0 0 30px rgba(241,246,244,0.15); }
+
+        /* Bento card stagger reveal */
+        .bento-animate {
+            opacity: 0;
+            transform: translateY(36px) scale(0.97);
+            transition: opacity 0.55s cubic-bezier(.22,1,.36,1),
+                        transform 0.55s cubic-bezier(.22,1,.36,1);
+        }
+        .bento-animate.is-visible {
+            opacity: 1;
+            transform: none;
+        }
+
+        /* Scroll-linked horizontal line in features heading */
+        .scan-line {
+            height: 1px;
+            width: 0;
+            background: linear-gradient(90deg,#ffc801,transparent);
+            transition: width 1.2s cubic-bezier(.22,1,.36,1) 0.2s;
+            margin: 12px auto 0;
+        }
+        .scan-line.is-visible { width: 220px; }
+            @keyframes btnShine {
+            0% { transform: translateX(-150%) skewX(12deg); }
+            100% { transform: translateX(200%) skewX(12deg); }
+        }
+</style>
+</head>
+<body class="selection:bg-primary-container selection:text-on-primary-container">
+<!-- Scroll progress bar -->
+<div id="scroll-progress"></div>
+<!-- Navbar -->
+<header class="fixed top-0 w-full z-50 backdrop-blur-xl border-b border-white/10 bg-surface/80 shadow-sm">
+<nav aria-label="Global" class="flex justify-between items-center px-gutter py-4 max-w-7xl mx-auto">
+<a class="font-display-lg text-display-lg-mobile md:text-display-lg font-bold text-primary-fixed-dim tracking-tighter active:scale-95 duration-150" href="#">
+                NeuralFlow AI
+            </a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary-fixed-dim transition-colors" href="#features">Platform</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary-fixed-dim transition-colors" href="#pricing">Solutions</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary-fixed-dim transition-colors" href="#testimonials">Pricing</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary-fixed-dim transition-colors" href="#">Docs</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 rounded-lg font-label-md text-label-md hover:opacity-80 transition-opacity active:scale-95">
+                Get Started
+            </button>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section aria-labelledby="hero-title" class="relative min-h-screen flex items-center pt-20 px-gutter overflow-hidden bg-surface">
+<!-- Video Background -->
+<!-- Three.js Neural Network Background -->
+<div id="hero-three-mount" aria-hidden="true" style="position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;"></div>
+<!-- Vignette overlay — keeps text legible over the canvas -->
+<div aria-hidden="true" style="position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 72% 52% at 50% 50%,transparent 0%,#172b36 100%),linear-gradient(to bottom,rgba(23,43,54,0.45) 0%,#172b36 90%);"></div>
+<div class="relative z-10 max-w-4xl mx-auto text-center animate-stagger">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-container/20 border border-secondary-container/30 text-secondary text-xs uppercase tracking-widest mb-6">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+                    Next-Gen Data Orchestration
+                </div>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-white mb-6" id="hero-title">
+                    Automate Every <span class="text-primary-fixed-dim">Data Decision</span> with AI
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-2xl mx-auto">
+                    The enterprise command center for real-time intelligence. Scale your data pipelines with unshakeable reliability and high-vibrancy predictive analytics.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="px-8 py-4 bg-primary-fixed-dim text-black font-bold rounded-lg hover:shadow-[0_0_20px_rgba(179,184,202,0.5)] transition-all active:scale-95">
+                        Deploy Neural Node
+                    </button>
+<button class="px-8 py-4 border border-outline text-white font-bold rounded-lg hover:bg-white/5 transition-all active:scale-95 backdrop-blur-sm">
+                        View Technical Docs
+                    </button>
+</div>
+</div>
+</section>
+<!-- Divider -->
+<div class="section-divider" aria-hidden="true">
+  <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,60 C360,120 1080,0 1440,60 L1440,120 L0,120 Z" fill="#172b36"/>
+  </svg>
+</div>
+<!-- Features Section (Bento/Accordion) -->
+<section aria-labelledby="features-title" class="py-24 px-gutter max-w-7xl mx-auto" id="features">
+<div class="text-center mb-16" data-reveal="up">
+<h2 class="font-headline-lg text-headline-lg text-white mb-4" id="features-title"><span class="animated-underline">Precision Engineering</span> for Scale</h2>
+<p class="text-on-surface-variant max-w-xl mx-auto">Seamlessly transition from prototype to production with tools built for the modern data stack.</p>
+<div class="scan-line mx-auto"></div>
+</div>
+<!-- Mobile: Accordion (Visible < 768px) -->
+<div class="md:hidden space-y-4" id="feature-accordion">
+<div class="accordion-item active glass-card rounded-xl p-4" data-feature-index="0">
+<button class="w-full flex justify-between items-center text-left" onclick="toggleAccordion(0)">
+<span class="font-headline-md text-headline-md text-primary-fixed-dim">Real-time Sync</span>
+<span class="material-symbols-outlined transition-transform">expand_more</span>
+</button>
+<div class="accordion-content mt-4 text-on-surface-variant">
+                        Synchronize multi-cloud environments in milliseconds with zero packet loss and total ACID compliance.
+                    </div>
+</div>
+<div class="accordion-item glass-card rounded-xl p-4" data-feature-index="1">
+<button class="w-full flex justify-between items-center text-left" onclick="toggleAccordion(1)">
+<span class="font-headline-md text-headline-md text-primary-fixed-dim">Predictive Flow</span>
+<span class="material-symbols-outlined transition-transform">expand_more</span>
+</button>
+<div class="accordion-content mt-4 text-on-surface-variant">
+                        Our AI engine anticipates node failure before it happens, rerouting traffic through optimized latent paths.
+                    </div>
+</div>
+<div class="accordion-item glass-card rounded-xl p-4" data-feature-index="2">
+<button class="w-full flex justify-between items-center text-left" onclick="toggleAccordion(2)">
+<span class="font-headline-md text-headline-md text-primary-fixed-dim">Neural Security</span>
+<span class="material-symbols-outlined transition-transform">expand_more</span>
+</button>
+<div class="accordion-content mt-4 text-on-surface-variant">
+                        Hardware-level encryption with AI-driven threat detection that evolves as fast as the security landscape.
+                    </div>
+</div>
+</div>
+<!-- Desktop: Bento Grid (Visible >= 768px) -->
+<div class="hidden md:grid grid-cols-12 gap-6 h-[600px]" id="feature-bento">
+<div class="col-span-8 glass-card rounded-2xl relative overflow-hidden group cursor-pointer bento-animate" style="transition-delay:0.05s" onclick="syncWithAccordion(0)">
+
+  <!-- Full-bleed background image -->
+  <img
+    src="realtime_architecture.png"
+    alt="Real-time data architecture visualization with glowing cyan fiber optic nodes"
+    style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 0.6s ease;filter:brightness(0.55) saturate(1.2);"
+    loading="lazy"
+  />
+
+  <!-- Hover zoom via group -->
+  <style>.group:hover > img:first-of-type { transform: scale(1.05); }        @keyframes btnShine {
+            0% { transform: translateX(-150%) skewX(12deg); }
+            100% { transform: translateX(200%) skewX(12deg); }
+        }
+</style>
+
+  <!-- Gradient overlay so text stays readable -->
+  <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(23,43,54,0.96) 0%,rgba(23,43,54,0.55) 55%,rgba(23,43,54,0.1) 100%);pointer-events:none;"></div>
+  <!-- Subtle cyan left border glow -->
+  <div style="position:absolute;top:0;left:0;bottom:0;width:3px;background:linear-gradient(to bottom,transparent,#ffc801,transparent);opacity:0.6;"></div>
+
+  <!-- Top-right icon -->
+  <div class="absolute top-0 right-0 p-8">
+    <span class="material-symbols-outlined text-6xl text-primary-fixed-dim opacity-20 group-hover:opacity-100 transition-opacity" style="transition:opacity 0.3s ease;">sync_alt</span>
+  </div>
+
+
+
+  <!-- Text content — bottom -->
+  <div class="absolute bottom-0 left-0 right-0 p-8">
+    <h3 class="font-headline-lg text-headline-lg text-white mb-3">Real-time Architecture</h3>
+    <p class="text-on-surface-variant text-body-lg max-w-md">Proprietary ledger system ensuring 100% data integrity across decentralized nodes during high-velocity transactions.</p>
+  </div>
+</div>
+<div class="col-span-4 glass-card rounded-2xl shimmer-border relative overflow-hidden group cursor-pointer bento-animate" style="transition-delay:0.18s" onclick="syncWithAccordion(1)">
+
+  <!-- Full-bleed background image -->
+  <img
+    src="predictive_flow.png"
+    alt="Predictive AI data flow visualization with glowing cyan and green river streams"
+    style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 0.6s ease;filter:brightness(0.5) saturate(1.3);"
+    loading="lazy"
+  />
+
+  <!-- Dark gradient overlay -->
+  <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(23,43,54,0.97) 0%,rgba(23,43,54,0.45) 55%,rgba(23,43,54,0.05) 100%);pointer-events:none;"></div>
+  <!-- Cyan top accent line -->
+  <div style="position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(to right,transparent,#ffc801,transparent);opacity:0.7;"></div>
+
+  <!-- Icon top-left -->
+  <div class="absolute top-6 left-6">
+    <div style="width:40px;height:40px;border-radius:10px;background:rgba(255,200,1,0.12);border:1px solid rgba(255,200,1,0.25);display:flex;align-items:center;justify-content:center;backdrop-filter:blur(8px);">
+      <span class="material-symbols-outlined text-cyan-400" style="font-variation-settings:'FILL' 1;font-size:20px;color:#ffc801;">insights</span>
+    </div>
+  </div>
+
+
+
+  <!-- Text content bottom -->
+  <div class="absolute bottom-0 left-0 right-0 p-6">
+    <h3 class="font-headline-md text-headline-md text-white mb-2">Predictive Flow</h3>
+    <p class="text-on-surface-variant text-sm">Self-healing pipelines that adjust to data volatility dynamically.</p>
+  </div>
+</div>
+<div class="col-span-4 glass-card rounded-2xl relative overflow-hidden group cursor-pointer bento-animate" style="transition-delay:0.3s" onclick="syncWithAccordion(2)">
+
+  <!-- Full-bleed background image -->
+  <img
+    src="neural_security.png"
+    alt="Neural security AI shield visualization with violet glow and radar rings"
+    style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 0.6s ease;filter:brightness(0.5) saturate(1.2);"
+    loading="lazy"
+  />
+
+  <!-- Dark gradient overlay -->
+  <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(23,43,54,0.97) 0%,rgba(23,43,54,0.45) 55%,rgba(23,43,54,0.05) 100%);pointer-events:none;"></div>
+  <!-- Violet top accent line -->
+  <div style="position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(to right,transparent,#ff9932,transparent);opacity:0.7;"></div>
+
+  <!-- Icon top-left -->
+  <div class="absolute top-6 left-6">
+    <div style="width:40px;height:40px;border-radius:10px;background:rgba(255,153,50,0.12);border:1px solid rgba(255,153,50,0.25);display:flex;align-items:center;justify-content:center;backdrop-filter:blur(8px);">
+      <span class="material-symbols-outlined" style="font-size:20px;color:#ff9932;">security</span>
+    </div>
+  </div>
+
+
+
+  <!-- Text content bottom -->
+  <div class="absolute bottom-0 left-0 right-0 p-6">
+    <h3 class="font-headline-md text-headline-md text-white mb-2">Neural Security</h3>
+    <p class="text-on-surface-variant text-sm">End-to-end encryption enforced by AI guardians.</p>
+  </div>
+</div>
+<div class="col-span-8 glass-card rounded-2xl p-8 flex items-center gap-8 group cursor-pointer bento-animate" style="transition-delay:0.42s">
+<div class="flex-1">
+
+  <h3 class="font-headline-md text-headline-md text-white mb-2">Collaborative Hub</h3>
+  <p class="text-on-surface-variant mb-5">Share live dashboards and interactive models with your entire engineering fleet.</p>
+  <!-- Active user avatars -->
+  <div class="flex items-center gap-1" title="3 engineers active now">
+    <div style="width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#ffc801,#ff9932);border:2px solid #172b36;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#172b36;margin-left:-4px;">AK</div>
+    <div style="width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#f1f6f4,#ffc801);border:2px solid #172b36;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#172b36;margin-left:-8px;">RJ</div>
+    <div style="width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#ffd166,#ff6b6b);border:2px solid #172b36;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#172b36;margin-left:-8px;">SC</div>
+    <span class="text-on-surface-variant text-xs ml-2">+12 online</span>
+  </div>
+</div>
+<!-- Dashboard preview image -->
+<div class="relative flex-shrink-0" style="width:200px;height:100%;">
+  <div style="position:absolute;inset:0;border-radius:12px;background:linear-gradient(135deg,rgba(255,200,1,0.08),rgba(255,153,50,0.08));border:1px solid rgba(255,200,1,0.18);overflow:hidden;box-shadow:0 0 32px rgba(255,200,1,0.08) inset;">
+    <img
+      src="collaborative_hub.png"
+      alt="Collaborative data pipeline dashboard showing live data flows and team activity"
+      style="width:100%;height:100%;object-fit:cover;object-position:top;border-radius:11px;transition:transform 0.4s ease;filter:brightness(0.92) saturate(1.1);"
+      loading="lazy"
+    />
+    <!-- Subtle top shine -->
+    <div style="position:absolute;top:0;left:0;right:0;height:40px;background:linear-gradient(to bottom,rgba(255,200,1,0.06),transparent);pointer-events:none;border-radius:11px 11px 0 0;"></div>
+  </div>
+  <!-- Hover zoom on the card triggers image zoom -->
+  <style>.group:hover img { transform: scale(1.06); }        @keyframes btnShine {
+            0% { transform: translateX(-150%) skewX(12deg); }
+            100% { transform: translateX(200%) skewX(12deg); }
+        }
+</style>
+</div>
+</div>
+</div>
+</section>
+<!-- Divider -->
+<div class="section-divider" aria-hidden="true" style="transform:scaleY(-1);">
+  <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,60 C480,0 960,120 1440,60 L1440,120 L0,120 Z" fill="#08080b"/>
+  </svg>
+</div>
+<!-- Pricing Section (Isolated Engine) -->
+<section aria-labelledby="pricing-title" class="py-24 px-gutter bg-surface-container-lowest" id="pricing">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end gap-8 mb-16" data-reveal="up">
+<div class="max-w-xl">
+<h2 class="font-headline-lg text-headline-lg text-white mb-4" id="pricing-title"><span class="animated-underline">Scalable Infrastructure</span> Pricing</h2>
+<p class="text-on-surface-variant">Pay only for the neural capacity you use. Transparent, technical, and built for growth.</p>
+</div>
+<div class="flex flex-col items-end gap-4">
+<!-- Currency Selector -->
+<div class="flex items-center gap-2 bg-surface-variant p-1 rounded-lg">
+<button class="currency-btn px-3 py-1 rounded bg-primary-fixed-dim text-black text-xs font-bold transition-all" onclick="updatePricing('USD')">USD</button>
+<button class="currency-btn px-3 py-1 rounded text-white text-xs font-bold hover:bg-white/10 transition-all" onclick="updatePricing('EUR')">EUR</button>
+<button class="currency-btn px-3 py-1 rounded text-white text-xs font-bold hover:bg-white/10 transition-all" onclick="updatePricing('INR')">INR</button>
+</div>
+<!-- Billing Toggle -->
+<div class="flex items-center gap-3">
+<span class="text-xs font-label-md text-on-surface-variant">Monthly</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only toggle-checked" id="billing-toggle" onchange="toggleBilling()" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-variant rounded-full border border-outline toggle-label transition-colors">
+<div class="absolute top-1 left-1 bg-white w-4 h-4 rounded-full transition-transform duration-200"></div>
+</div>
+</label>
+<span class="text-xs font-label-md text-white">Annual <span class="text-tertiary-fixed-dim">(-20%)</span></span>
+</div>
+</div>
+</div>
+<div class="grid md:grid-cols-3 gap-8" data-stagger>
+<!-- Pricing Card 1 -->
+<div class="glass-card rounded-2xl p-8 flex flex-col price-glow-1">
+<span class="text-sm text-on-surface-variant uppercase tracking-widest mb-2">Developer</span>
+<div class="mb-6">
+<span class="text-4xl font-bold text-white currency-symbol">$</span>
+<span class="text-6xl font-bold text-white pricing-value" data-plan="dev">0</span>
+<span class="text-on-surface-variant">/mo</span>
+</div>
+<ul class="space-y-4 mb-8 flex-1">
+<li class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm">check_circle</span> 10k Events/month
+                            </li>
+<li class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm">check_circle</span> 2 AI Workflows
+                            </li>
+<li class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm">check_circle</span> Community Support
+                            </li>
+</ul>
+<button class="w-full py-4 border border-outline rounded-lg text-white font-bold hover:bg-white/5">Start Prototyping</button>
+</div>
+<!-- Pricing Card 2 (Pro) -->
+<div class="glass-card rounded-2xl p-8 flex flex-col border-primary-fixed-dim/30 relative price-glow-2">
+<div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-primary-fixed-dim text-black px-4 py-1 rounded-full text-xs font-bold uppercase">Popular</div>
+<span class="text-sm text-primary-fixed-dim uppercase tracking-widest mb-2">Professional</span>
+<div class="mb-6">
+<span class="text-4xl font-bold text-white currency-symbol">$</span>
+<span class="text-6xl font-bold text-white pricing-value" data-plan="pro">49</span>
+<span class="text-on-surface-variant">/mo</span>
+</div>
+<ul class="space-y-4 mb-8 flex-1">
+<li class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm">check_circle</span> 1M Events/month
+                            </li>
+<li class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm">check_circle</span> Unlimited Workflows
+                            </li>
+<li class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm">check_circle</span> 24/7 Priority Support
+                            </li>
+<li class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm">check_circle</span> Custom Connectors
+                            </li>
+</ul>
+<button class="w-full py-4 bg-primary-fixed-dim text-black rounded-lg font-bold hover:shadow-[0_0_20px_rgba(179,184,202,0.3)]">Upgrade to Pro</button>
+</div>
+<!-- Pricing Card 3 -->
+<div class="glass-card rounded-2xl p-8 flex flex-col price-glow-3">
+<span class="text-sm text-on-surface-variant uppercase tracking-widest mb-2">Enterprise</span>
+<div class="mb-6">
+<span class="text-6xl font-bold text-white">Custom</span>
+</div>
+<p class="text-on-surface-variant mb-8 flex-1">Bespoke SLA, air-gapped deployment, and dedicated AI model training for global fleets.</p>
+<button class="w-full py-4 border border-outline rounded-lg text-white font-bold hover:bg-white/5">Talk to Sales</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section aria-labelledby="testimonial-title" class="py-24 px-gutter max-w-5xl mx-auto" id="testimonials">
+<h2 class="sr-only" id="testimonial-title">Customer Testimonials</h2>
+<div class="glass-card rounded-3xl p-12 relative testimonial-card" data-reveal="scale">
+<span class="material-symbols-outlined text-8xl text-primary-fixed-dim absolute top-0 left-0 -translate-x-8 -translate-y-8 opacity-20">format_quote</span>
+<blockquote class="relative z-10">
+<p class="font-headline-md text-headline-md text-white italic leading-relaxed mb-8">
+                        "NeuralFlow AI has completely redefined our data lifecycle. What used to take hours of manual scripting is now handled by their predictive engine in real-time. It's not just a tool; it's a force multiplier for our engineering team."
+                    </p>
+<cite class="flex items-center gap-4 not-italic">
+<div class="w-12 h-12 rounded-full bg-surface-variant border border-white/10 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A professional portrait of a tech executive in a dark environment with soft purple rim lighting. The person is looking confidently at the camera, representing authority and modern leadership in the software industry." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4uQawqHIO8OrmLwKCvLJZKL3kvQTd2NWJbXPG8mtd2ciMXkeeseGNFFWcUVLB_WpWne3cig-j5j0jITYAYTPTyHm1sVONnvRbSZ38zcQkiyUXEIlvcxttcHGcn-quk-oQj6GHZlqqfZ0p71l2V5EWaUYJcSXp4pHjbL0E-pbjCoSnU6-TSLl00IL6e7sWZnwnJCn5aDWLxNkTPvocfcMEZpjxamAEDHBqZeIas6_W73kjZKc0B1O4lT7uqytoZwiFI-C_jOmz7vBd"/>
+</div>
+<div>
+<div class="font-bold text-white">Sarah Jenkins</div>
+<div class="text-on-surface-variant text-sm">CTO, DataStellar Corp</div>
+</div>
+</cite>
+</blockquote>
+</div>
+</section>
+<!-- Divider -->
+<div class="section-divider" aria-hidden="true">
+  <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,0 C360,80 1080,80 1440,0 L1440,120 L0,120 Z" fill="#08080b"/>
+  </svg>
+</div>
+<!-- CTA Section -->
+<section aria-labelledby="cta-title" class="py-24 px-gutter text-center relative overflow-hidden">
+<div class="cta-beam" aria-hidden="true"></div>
+<div class="relative z-10 max-w-3xl mx-auto" data-reveal="zoom">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-white mb-6" id="cta-title">Ready to <span class="animated-underline">Accelerate?</span></h2>
+<p class="text-on-surface-variant text-body-lg mb-10">Join <span class="count-up text-primary-fixed-dim font-bold" data-target="500">0</span>+ enterprises optimizing their decisions with NeuralFlow AI.</p>
+<form class="flex flex-col sm:flex-row gap-3 max-w-lg mx-auto" onsubmit="event.preventDefault(); alert('Request Received');">
+<input class="flex-1 bg-surface-container-low border border-outline-variant rounded-lg px-4 py-3 text-white focus:ring-2 focus:ring-primary-fixed-dim outline-none transition-all" placeholder="Enter your engineering email" required="" type="email"/>
+<button class="relative bg-primary-fixed-dim text-black font-bold px-8 py-3 rounded-lg hover:shadow-[0_0_25px_rgba(255,200,1,0.5)] active:scale-95 transition-all overflow-hidden group flex items-center justify-center gap-2" type="submit">
+    <span>Request Access</span>
+    <span class="material-symbols-outlined transform group-hover:translate-x-1.5 transition-transform duration-300" style="font-size: 20px;">arrow_forward</span>
+    <!-- Shine animation overlay -->
+    <div class="absolute inset-0 -translate-x-[150%] group-hover:animate-[btnShine_1.5s_ease-in-out_infinite] bg-gradient-to-r from-transparent via-white/50 to-transparent skew-x-12"></div>
+</button>
+</form>
+<p class="mt-4 text-xs text-on-surface-variant">No credit card required. SOC2 compliant.</p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 border-t border-outline-variant/30 bg-surface-container-lowest" role="contentinfo">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 px-gutter max-w-7xl mx-auto">
+<div class="col-span-2 md:col-span-1">
+<div class="font-headline-md text-headline-md font-black text-on-surface mb-4">NeuralFlow AI</div>
+<p class="text-on-surface-variant text-sm max-w-xs">Building the future of autonomous enterprise operations.</p>
+</div>
+<div>
+<h4 class="text-white font-bold mb-4">Resources</h4>
+<ul class="space-y-2 text-sm text-on-surface-variant">
+<li><a class="hover:text-primary-fixed-dim transition-colors" href="#">Documentation</a></li>
+<li><a class="hover:text-primary-fixed-dim transition-colors" href="#">API Reference</a></li>
+<li><a class="hover:text-primary-fixed-dim transition-colors" href="#">Status</a></li>
+<li><a class="hover:text-primary-fixed-dim transition-colors" href="#">Security</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold mb-4">Company</h4>
+<ul class="space-y-2 text-sm text-on-surface-variant">
+<li><a class="hover:text-primary-fixed-dim transition-colors" href="#">About Us</a></li>
+<li><a class="hover:text-primary-fixed-dim transition-colors" href="#">Careers</a></li>
+<li><a class="hover:text-primary-fixed-dim transition-colors" href="#">Contact</a></li>
+<li><a class="hover:text-primary-fixed-dim transition-colors" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold mb-4">Newsletter</h4>
+<p class="text-xs text-on-surface-variant mb-4">Get technical updates directly in your inbox.</p>
+<div class="flex">
+<input class="w-full bg-surface-variant border-none rounded-l px-3 py-2 text-sm focus:ring-1 focus:ring-primary-fixed-dim" placeholder="Email" type="email"/>
+<button class="bg-primary-fixed-dim text-black px-3 rounded-r"><span class="material-symbols-outlined text-sm">send</span></button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-gutter mt-12 pt-8 border-t border-white/5 flex justify-between items-center text-xs text-on-surface-variant">
+<span>© 2024 NeuralFlow AI. All rights reserved.</span>
+<div class="flex gap-4">
+<a class="hover:text-white" href="#">Twitter</a>
+<a class="hover:text-white" href="#">LinkedIn</a>
+<a class="hover:text-white" href="#">GitHub</a>
+</div>
+</div>
+</footer>
+<script>
+        /**
+         * PRICING ENGINE
+         * Isolated logic with direct DOM manipulation
+         */
+        const PRICING_CONFIG = {
+            currencies: {
+                USD: { symbol: '$', rate: 1 },
+                EUR: { symbol: '€', rate: 0.92 },
+                INR: { symbol: '₹', rate: 83.2 }
+            },
+            plans: {
+                dev: { base: 0, annual_discount: 1 }, // 0 remains 0
+                pro: { base: 49, annual_discount: 0.8 }
+            },
+            currentCurrency: 'USD',
+            isAnnual: false
+        };
+
+        const priceNodes = document.querySelectorAll('.pricing-value');
+        const symbolNodes = document.querySelectorAll('.currency-symbol');
+        const currencyBtns = document.querySelectorAll('.currency-btn');
+
+        function updatePricing(currencyCode) {
+            PRICING_CONFIG.currentCurrency = currencyCode || PRICING_CONFIG.currentCurrency;
+            
+            // UI Button state
+            currencyBtns.forEach(btn => {
+                if (btn.innerText === PRICING_CONFIG.currentCurrency) {
+                    btn.classList.add('bg-primary-fixed-dim', 'text-black');
+                    btn.classList.remove('text-white', 'hover:bg-white/10');
+                } else {
+                    btn.classList.remove('bg-primary-fixed-dim', 'text-black');
+                    btn.classList.add('text-white', 'hover:bg-white/10');
+                }
+            });
+
+            // Update DOM Nodes
+            const currency = PRICING_CONFIG.currencies[PRICING_CONFIG.currentCurrency];
+            
+            symbolNodes.forEach(node => node.textContent = currency.symbol);
+            
+            priceNodes.forEach(node => {
+                const planKey = node.getAttribute('data-plan');
+                const plan = PRICING_CONFIG.plans[planKey];
+                
+                let val = plan.base * currency.rate;
+                if (PRICING_CONFIG.isAnnual) {
+                    val = val * plan.annual_discount;
+                }
+                
+                // Direct node mutation for performance
+                node.textContent = Math.round(val);
+            });
+        }
+
+        function toggleBilling() {
+            PRICING_CONFIG.isAnnual = document.getElementById('billing-toggle').checked;
+            updatePricing();
+        }
+
+        /**
+         * BENTO-TO-ACCORDION
+         * Context Persistence Logic
+         */
+        let activeIndex = 0;
+
+        function toggleAccordion(index) {
+            const items = document.querySelectorAll('.accordion-item');
+            items.forEach((item, i) => {
+                if (i === index) {
+                    item.classList.toggle('active');
+                    if (item.classList.contains('active')) {
+                        activeIndex = i;
+                    }
+                } else {
+                    item.classList.remove('active');
+                }
+            });
+        }
+
+        function syncWithAccordion(index) {
+            activeIndex = index;
+            // Update mobile accordion state for when they resize
+            const items = document.querySelectorAll('.accordion-item');
+            items.forEach((item, i) => {
+                if (i === index) {
+                    item.classList.add('active');
+                } else {
+                    item.classList.remove('active');
+                }
+            });
+        }
+
+        // Initialize Price Engine
+        window.addEventListener('DOMContentLoaded', () => {
+            updatePricing('USD');
+        });
+
+        // Ensure proper state on resize
+        window.addEventListener('resize', () => {
+            if (window.innerWidth < 768) {
+                syncWithAccordion(activeIndex);
+            }
+        });
+    </script>
+
+    <!-- ═══════════════════════════════════════════════════════
+         SCROLL ANIMATION ENGINE
+         - Scroll progress bar
+         - Reveal-on-scroll (data-reveal, data-stagger)
+         - Navbar shrink
+         - Bento card stagger
+         - Scan-line trigger
+         - Count-up numbers
+         - Footer links fade
+    ════════════════════════════════════════════════════════ -->
+    <script>
+    (function () {
+      'use strict';
+
+      /* ── 1. SCROLL PROGRESS BAR ─────────────────────────────── */
+      var progressBar = document.getElementById('scroll-progress');
+      function updateProgress() {
+        var scrollTop  = window.scrollY || document.documentElement.scrollTop;
+        var docHeight  = document.documentElement.scrollHeight - window.innerHeight;
+        var pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+        if (progressBar) progressBar.style.width = pct + '%';
+      }
+
+      /* ── 2. NAVBAR SHRINK ────────────────────────────────────── */
+      var header = document.querySelector('header');
+      function updateNavbar() {
+        if (!header) return;
+        if (window.scrollY > 60) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+        }
+      }
+
+      /* ── 3. PARALLAX LAYER (hero content subtle drift) ───────── */
+      var heroContent = document.querySelector('.animate-stagger');
+      function updateParallax() {
+        if (!heroContent) return;
+        var scrollY = window.scrollY;
+        var heroH   = window.innerHeight;
+        if (scrollY < heroH) {
+          heroContent.style.transform = 'translateY(' + (scrollY * 0.18) + 'px)';
+          heroContent.style.opacity   = String(1 - (scrollY / heroH) * 1.4);
+        }
+      }
+
+      /* Throttled scroll handler */
+      var ticking = false;
+      window.addEventListener('scroll', function () {
+        if (!ticking) {
+          requestAnimationFrame(function () {
+            updateProgress();
+            updateNavbar();
+            updateParallax();
+            ticking = false;
+          });
+          ticking = true;
+        }
+      }, { passive: true });
+
+      /* Run once on load */
+      updateProgress();
+      updateNavbar();
+
+      /* ── 4. INTERSECTION OBSERVER — reveal elements ──────────── */
+      var revealEls  = document.querySelectorAll('[data-reveal]');
+      var staggerEls = document.querySelectorAll('[data-stagger]');
+      var scanLines  = document.querySelectorAll('.scan-line');
+      var bentoEls   = document.querySelectorAll('.bento-animate');
+
+      var revealObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            /* Trigger scan-line if inside this element */
+            var sl = entry.target.querySelector('.scan-line');
+            if (sl) sl.classList.add('is-visible');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+
+      revealEls.forEach(function (el) { revealObserver.observe(el); });
+      staggerEls.forEach(function (el) { revealObserver.observe(el); });
+
+      /* Scan lines (standalone, not inside a data-reveal) */
+      var scanObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            scanObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.5 });
+      scanLines.forEach(function (el) { scanObserver.observe(el); });
+
+      /* ── 5. BENTO CARDS — staggered entrance ─────────────────── */
+      var bentoObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            bentoObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+      bentoEls.forEach(function (el) { bentoObserver.observe(el); });
+
+      /* ── 6. COUNT-UP NUMBER ANIMATION ────────────────────────── */
+      var counters = document.querySelectorAll('.count-up[data-target]');
+      function animateCounter(el) {
+        var target   = parseInt(el.getAttribute('data-target'), 10);
+        var duration = 1800;
+        var start    = null;
+        function step(ts) {
+          if (!start) start = ts;
+          var progress = Math.min((ts - start) / duration, 1);
+          /* Ease-out cubic */
+          var eased = 1 - Math.pow(1 - progress, 3);
+          el.textContent = Math.floor(eased * target);
+          if (progress < 1) requestAnimationFrame(step);
+          else el.textContent = target;
+        }
+        requestAnimationFrame(step);
+      }
+      var counterObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            animateCounter(entry.target);
+            counterObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.5 });
+      counters.forEach(function (el) { counterObserver.observe(el); });
+
+      /* ── 7. FOOTER — fade up links ───────────────────────────── */
+      var footer = document.querySelector('footer');
+      if (footer) {
+        footer.setAttribute('data-reveal', 'up');
+        revealObserver.observe(footer);
+      }
+
+      /* ── 8. SECTION HEADING BADGE PULSE ─────────────────────── */
+      var badge = document.querySelector('.animate-stagger > div:first-child');
+      if (badge) badge.classList.add('badge-pulse');
+
+      /* ── 9. SMOOTH ACTIVE NAV LINK HIGHLIGHT ON SCROLL ───────── */
+      var sections = document.querySelectorAll('section[id], section[aria-labelledby]');
+      var navLinks = document.querySelectorAll('nav a[href^="#"]');
+      var sectionObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            var id = entry.target.id || entry.target.getAttribute('aria-labelledby');
+            navLinks.forEach(function (link) {
+              var href = link.getAttribute('href').replace('#', '');
+              if (href === id || (id && id.startsWith(href))) {
+                link.style.color = '#b3b8ca';
+                link.style.fontWeight = '700';
+              } else {
+                link.style.color = '';
+                link.style.fontWeight = '';
+              }
+            });
+          }
+        });
+      }, { threshold: 0.35 });
+      sections.forEach(function (s) { sectionObserver.observe(s); });
+
+    })();
+    </script>
+
+    <!-- ═══════════════════════════════════════════════════════
+         THREE.JS NEURAL NETWORK HERO BACKGROUND
+         Neural network data pipeline motion scene:
+         nodes · conduits · flowing particles · pulse rings
+         mouse parallax · scroll depth · device tier detection
+    ════════════════════════════════════════════════════════ -->
+    <script>
+    (function () {
+      var mount = document.getElementById('hero-three-mount');
+      if (!mount || typeof THREE === 'undefined') return;
+
+      // ── Device tier detection ──────────────────────────────
+      var isLowEnd = (navigator.hardwareConcurrency || 8) <= 4 || window.innerWidth < 768;
+      var NODE_COUNT     = isLowEnd ? 20  : 40;
+      var PARTICLE_COUNT = isLowEnd ? 60  : 120;
+      var STAR_COUNT     = isLowEnd ? 800 : 2000;
+
+      // ── Renderer ──────────────────────────────────────────
+      var renderer = new THREE.WebGLRenderer({ antialias: !isLowEnd, alpha: true, powerPreference: 'high-performance' });
+      renderer.setSize(window.innerWidth, window.innerHeight);
+      renderer.setPixelRatio(isLowEnd ? 1 : Math.min(window.devicePixelRatio, 2));
+      renderer.setClearColor(0x000000, 0);
+      mount.appendChild(renderer.domElement);
+
+      // ── Scene & Camera ─────────────────────────────────────
+      var scene  = new THREE.Scene();
+      var camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 1000);
+      camera.position.set(0, 0, 50);
+
+      // ── Glow texture factory ───────────────────────────────
+      function makeGlow(r1, g1, b1, r2, g2, b2) {
+        var c = document.createElement('canvas'); c.width = c.height = 64;
+        var ctx = c.getContext('2d');
+        var gr = ctx.createRadialGradient(32, 32, 0, 32, 32, 32);
+        gr.addColorStop(0,   'rgba('+r1+','+g1+','+b1+',0.88)');
+        gr.addColorStop(0.4, 'rgba('+r2+','+g2+','+b2+',0.22)');
+        gr.addColorStop(1,   'rgba(0,0,0,0)');
+        ctx.fillStyle = gr; ctx.fillRect(0, 0, 64, 64);
+        return new THREE.CanvasTexture(c);
+      }
+      var glowCyan   = makeGlow(70,217,255, 70,217,255);
+      var glowViolet = makeGlow(143,124,255, 143,124,255);
+      var glowGreen  = makeGlow(101,244,168, 101,244,168);
+
+      // ── Layer 1: Star field ────────────────────────────────
+      var starGeo = new THREE.BufferGeometry();
+      var starPos = new Float32Array(STAR_COUNT * 3);
+      for (var i = 0; i < STAR_COUNT * 3; i++) starPos[i] = (Math.random() - 0.5) * 400;
+      starGeo.setAttribute('position', new THREE.BufferAttribute(starPos, 3));
+      var starMat = new THREE.PointsMaterial({ color: 0xffffff, size: 0.15, transparent: true, opacity: 0.35, sizeAttenuation: true });
+      var stars = new THREE.Points(starGeo, starMat);
+      scene.add(stars);
+
+      // ── Layer 2: Data nodes ────────────────────────────────
+      var nodeColors = [0xffc801, 0xf1f6f4, 0xff9932, 0xffd166, 0xffc801, 0xff9932];
+      var nodes = [], nodeData = [];
+      for (var i = 0; i < NODE_COUNT; i++) {
+        var size = Math.random() * 0.6 + 0.2;
+        var geo  = new THREE.SphereGeometry(size, 16, 16);
+        var color = nodeColors[Math.floor(Math.random() * nodeColors.length)];
+        var mat  = new THREE.MeshBasicMaterial({ color: color, transparent: true, opacity: Math.random() * 0.5 + 0.45 });
+        var mesh = new THREE.Mesh(geo, mat);
+        mesh.position.set((Math.random()-0.5)*80, (Math.random()-0.5)*45, (Math.random()-0.5)*30);
+        scene.add(mesh); nodes.push(mesh);
+        nodeData.push({ baseY: mesh.position.y, speed: Math.random()*0.3+0.08, amp: Math.random()*1.5+0.5, off: Math.random()*Math.PI*2 });
+      }
+
+      // ── Layer 3: Glow sprites on first 12 nodes ────────────
+      var glowSprites = [];
+      for (var i = 0; i < Math.min(12, nodes.length); i++) {
+        var tex = i%3===0 ? glowGreen : i%3===1 ? glowCyan : glowViolet;
+        var sm = new THREE.SpriteMaterial({ map: tex, transparent: true, opacity: 0.55, blending: THREE.AdditiveBlending, depthWrite: false });
+        var sp = new THREE.Sprite(sm); sp.scale.set(10,10,1); sp.position.copy(nodes[i].position);
+        scene.add(sp); glowSprites.push(sp);
+      }
+
+      // ── Layer 4: Conduit lines ─────────────────────────────
+      var THRESHOLD = 22;
+      var lineMat = new THREE.LineBasicMaterial({ color: 0xffc801, transparent: true, opacity: 0.12, blending: THREE.AdditiveBlending, depthWrite: false });
+      var connections = [];
+      for (var i = 0; i < NODE_COUNT; i++) {
+        for (var j = i+1; j < NODE_COUNT; j++) {
+          if (nodes[i].position.distanceTo(nodes[j].position) < THRESHOLD) {
+            var pts = [nodes[i].position.clone(), nodes[j].position.clone()];
+            var lg = new THREE.BufferGeometry().setFromPoints(pts);
+            var ln = new THREE.Line(lg, lineMat);
+            scene.add(ln); connections.push({ from: i, to: j, line: ln });
+          }
+        }
+      }
+
+      // ── Layer 5: Flowing particles ─────────────────────────
+      var pPos      = new Float32Array(PARTICLE_COUNT * 3);
+      var pProgress = new Float32Array(PARTICLE_COUNT);
+      var pConn     = new Int32Array(PARTICLE_COUNT);
+      var pSpeed    = new Float32Array(PARTICLE_COUNT);
+      var connLen   = Math.max(1, connections.length);
+      for (var i = 0; i < PARTICLE_COUNT; i++) {
+        pConn[i]     = Math.floor(Math.random() * connLen);
+        pProgress[i] = Math.random();
+        pSpeed[i]    = Math.random() * 0.005 + 0.001;
+      }
+      var pGeo = new THREE.BufferGeometry();
+      pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
+      var pMat = new THREE.PointsMaterial({ color: 0xffc801, size: 0.55, transparent: true, opacity: 0.95, blending: THREE.AdditiveBlending, depthWrite: false, sizeAttenuation: true });
+      scene.add(new THREE.Points(pGeo, pMat));
+
+      // ── Layer 6: Pulse rings ───────────────────────────────
+      var pulseRings = [];
+      var pulseColors = [0xffc801, 0xff9932, 0xf1f6f4];
+      function spawnPulse(nodeIdx) {
+        var color = pulseColors[Math.floor(Math.random() * 3)];
+        var rg = new THREE.RingGeometry(0.1, 0.35, 48);
+        var rm = new THREE.MeshBasicMaterial({ color: color, transparent: true, opacity: 0.75, side: THREE.DoubleSide, blending: THREE.AdditiveBlending, depthWrite: false });
+        var ring = new THREE.Mesh(rg, rm);
+        ring.position.copy(nodes[nodeIdx].position);
+        ring.lookAt(camera.position);
+        scene.add(ring);
+        pulseRings.push({ mesh: ring, progress: 0, speed: 0.013 + Math.random() * 0.008 });
+      }
+      var lastPulse = 0, nextPulseDelay = 2000;
+
+      // ── Layer 7: Core cluster ──────────────────────────────
+      var coreNodes = [];
+      for (var i = 0; i < 6; i++) {
+        var ang = (i/6)*Math.PI*2, r = 4.5;
+        var cg = new THREE.SphereGeometry(0.85, 24, 24);
+        var cm = new THREE.MeshBasicMaterial({ color: 0xff9932, transparent: true, opacity: 0.9 });
+        var cn = new THREE.Mesh(cg, cm);
+        cn.position.set(Math.cos(ang)*r, Math.sin(ang)*r*0.55, Math.sin(ang*0.5)*1.5);
+        scene.add(cn); coreNodes.push(cn);
+        var csm = new THREE.SpriteMaterial({ map: glowViolet, transparent: true, opacity: 0.75, blending: THREE.AdditiveBlending, depthWrite: false });
+        var csp = new THREE.Sprite(csm); csp.scale.set(14,14,1); csp.position.copy(cn.position);
+        scene.add(csp);
+      }
+      var coreLineMat = new THREE.LineBasicMaterial({ color: 0xff9932, transparent: true, opacity: 0.25, blending: THREE.AdditiveBlending, depthWrite: false });
+      for (var i = 0; i < 6; i++) {
+        var j = (i+1)%6;
+        scene.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([coreNodes[i].position.clone(), coreNodes[j].position.clone()]), coreLineMat));
+      }
+
+      // ── Mouse parallax ────────────────────────────────────
+      var tCamX = 0, tCamY = 0;
+      window.addEventListener('mousemove', function(e) {
+        tCamX =  (e.clientX / window.innerWidth  - 0.5) * 12;
+        tCamY = -(e.clientY / window.innerHeight - 0.5) *  6;
+      });
+
+      // ── Scroll depth ──────────────────────────────────────
+      var scrollProg = 0;
+      window.addEventListener('scroll', function() {
+        var heroEl = mount.parentElement;
+        var heroH  = heroEl ? heroEl.offsetHeight : window.innerHeight;
+        scrollProg = Math.min(window.scrollY / heroH, 1);
+      }, { passive: true });
+
+      // ── Animation loop ────────────────────────────────────
+      var startTime = performance.now();
+      var orbitAngle = 0;
+
+      function animate() {
+        requestAnimationFrame(animate);
+        var elapsed = (performance.now() - startTime) / 1000;
+
+        // 1. Camera
+        orbitAngle += 0.00012;
+        var bx = Math.sin(orbitAngle) * 5, by = Math.cos(orbitAngle * 0.65) * 2;
+        camera.position.x += ((bx + tCamX) - camera.position.x) * 0.025;
+        camera.position.y += ((by + tCamY) - camera.position.y) * 0.025;
+        camera.position.z  = 50 + scrollProg * 22;
+        camera.lookAt(0, 0, 0);
+
+        // 2. Star opacity on scroll
+        starMat.opacity = 0.35 * (1 - scrollProg * 0.85);
+
+        // 3. Node float
+        for (var i = 0; i < nodes.length; i++) {
+          var d = nodeData[i];
+          nodes[i].position.y = d.baseY + Math.sin(elapsed * d.speed + d.off) * d.amp;
+        }
+
+        // 4. Glow sprites follow nodes
+        for (var i = 0; i < glowSprites.length; i++) glowSprites[i].position.copy(nodes[i].position);
+
+        // 5. Update conduit line endpoints
+        for (var i = 0; i < connections.length; i++) {
+          var c = connections[i];
+          var attr = c.line.geometry.attributes.position;
+          attr.setXYZ(0, nodes[c.from].position.x, nodes[c.from].position.y, nodes[c.from].position.z);
+          attr.setXYZ(1, nodes[c.to].position.x,   nodes[c.to].position.y,   nodes[c.to].position.z);
+          attr.needsUpdate = true;
+        }
+
+        // 6. Particles along connections
+        if (connections.length > 0) {
+          for (var i = 0; i < PARTICLE_COUNT; i++) {
+            pProgress[i] += pSpeed[i];
+            if (pProgress[i] > 1) { pProgress[i] = 0; pConn[i] = Math.floor(Math.random() * connections.length); }
+            var conn = connections[pConn[i]]; if (!conn) continue;
+            var fn = nodes[conn.from], tn = nodes[conn.to], t = pProgress[i];
+            pPos[i*3]   = fn.position.x + (tn.position.x - fn.position.x) * t;
+            pPos[i*3+1] = fn.position.y + (tn.position.y - fn.position.y) * t;
+            pPos[i*3+2] = fn.position.z + (tn.position.z - fn.position.z) * t;
+          }
+          pGeo.attributes.position.needsUpdate = true;
+        }
+
+        // 7. Core cluster rotation
+        var ca = elapsed * 0.12;
+        for (var i = 0; i < coreNodes.length; i++) {
+          var base = (i/6)*Math.PI*2 + ca, r = 4.5;
+          coreNodes[i].position.set(Math.cos(base)*r, Math.sin(base)*r*0.55, Math.sin(base*0.5)*1.5);
+        }
+
+        // 8. Pulse rings expand + fade
+        for (var i = pulseRings.length - 1; i >= 0; i--) {
+          var p = pulseRings[i]; p.progress += p.speed;
+          var s = 1 + p.progress * 14; p.mesh.scale.set(s, s, s);
+          p.mesh.material.opacity = Math.max(0, 0.72 * (1 - p.progress));
+          p.mesh.lookAt(camera.position);
+          if (p.progress >= 1) { scene.remove(p.mesh); p.mesh.geometry.dispose(); p.mesh.material.dispose(); pulseRings.splice(i, 1); }
+        }
+
+        // 9. Spawn new pulse
+        var now = performance.now();
+        if (now - lastPulse > nextPulseDelay) {
+          spawnPulse(Math.floor(Math.random() * NODE_COUNT));
+          lastPulse = now; nextPulseDelay = 2000 + Math.random() * 2000;
+        }
+
+        // 10. Star drift
+        stars.rotation.y += 0.00004; stars.rotation.x += 0.000018;
+
+        renderer.render(scene, camera);
+      }
+      animate();
+
+      // ── Resize ────────────────────────────────────────────
+      window.addEventListener('resize', function() {
+        camera.aspect = window.innerWidth / window.innerHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(window.innerWidth, window.innerHeight);
+        renderer.setPixelRatio(isLowEnd ? 1 : Math.min(window.devicePixelRatio, 2));
+      });
+    })();
+    </script>
+</body></html>
+
